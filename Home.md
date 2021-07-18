@@ -6,7 +6,7 @@ Tivemos como instrutores Mário Souto Coutinho ([@omariosouto](https://github.co
 
 O deploy está na Vercel no seguinte link:
 
-### [https://alurakut-three-jet.vercel.app/](https://alurakut-three-jet.vercel.app/)
+### [https://alurakut-three-jet.vercel.app](https://alurakut-three-jet.vercel.app)
 
 
 
